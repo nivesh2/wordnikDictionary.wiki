@@ -54,7 +54,8 @@ Display the word randomly jumbled (cat -> atc)
 OR Display another definition of the word
 OR Display another antonym of the word
 OR Display another synonym of the word
-		-3 quit
+
+	-3 quit
 			Display the word, its full dict, and quit
 
 > feel free to create a pull request.
