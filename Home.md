@@ -44,10 +44,10 @@ Check Wordnik API here -  http://developer.wordnik.com/docs
 
 	If correct word is entered, program should tell that the word is correct	
 	If incorrect word is entered, program should ask for
-		- 1. try again
+	- 1. try again
 			Lets user enter word again
 
-		- 2. hint
+	- 2. hint
 			Display a hint, and let user enter word again
 			Hint can be
 Display the word randomly jumbled (cat -> atc)
