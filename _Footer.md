@@ -1,0 +1,1 @@
+powered by [wordnik api](http://developer.wordnik.com/) | hacked by Nivesh Singh.
