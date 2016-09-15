@@ -4,9 +4,7 @@
 This is command line dictionary built using [wordnik](https://www.wordnik.com/) API.
 Check Wordnik API here -  http://developer.wordnik.com/docs
 
-##Requirements
-The command line tool should have following functions - 
-The output should be nicely formatted on console, and show all relevant information.
+##Features
 
 **1. Word Definitions**
 
@@ -41,11 +39,10 @@ The output should be nicely formatted on console, and show all relevant informat
 **7. Word Game**
 
 - ./dict play
-- The program should display a definition, synonym, or antonym
+- The program will display a definition, synonym, or antonym
 - And ask the user to enter the word
 
-	If correct word is entered, program should tell that the word is correct
-	* Other(not displayed) Synonyms of the word should be accepted as correct answer.
+	If correct word is entered, program should tell that the word is correct	
 	If incorrect word is entered, program should ask for
 		- 1. try again
 			Lets user enter word again
