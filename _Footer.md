@@ -1,1 +1,1 @@
-powered by [wordnik api](http://developer.wordnik.com/) | hacked by Nivesh Singh.
+powered by [wordnik api](http://developer.wordnik.com/) | hacked by [Nivesh Singh](http://nivesh2.github.io/portfolio).
