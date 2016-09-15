@@ -2,7 +2,6 @@
 #Command Line Dictionary Tool
 
 This is command line dictionary built using [wordnik](https://www.wordnik.com/) API.
-Check Wordnik API here -  http://developer.wordnik.com/docs
 
 ##Features
 
