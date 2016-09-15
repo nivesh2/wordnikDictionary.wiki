@@ -50,11 +50,12 @@ Check Wordnik API here -  http://developer.wordnik.com/docs
 	- 2. hint
 			Display a hint, and let user enter word again
 			Hint can be
-                 * Display the word randomly jumbled (cat -> atc)
-                 * OR Display another definition of the word
-                 * OR Display another antonym of the word
-                 * OR Display another synonym of the word
-	-3 quit
+                 - Display the word randomly jumbled (cat -> atc)
+                 - OR Display another definition of the word
+                 - OR Display another antonym of the word
+                 - OR Display another synonym of the word
+
+	- 3. quit
 			Display the word, its full dict, and quit
 
 > feel free to create a pull request.
