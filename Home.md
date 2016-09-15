@@ -44,18 +44,19 @@ Check Wordnik API here -  http://developer.wordnik.com/docs
 
 	If correct word is entered, program should tell that the word is correct	
 	If incorrect word is entered, program should ask for
-	- 1. try again
+	1. try again
 			Lets user enter word again
 
-	- 2. hint
+	2. hint
 			Display a hint, and let user enter word again
-			Hint can be
+			Hint can be:
+
                  - Display the word randomly jumbled (cat -> atc)
                  - OR Display another definition of the word
                  - OR Display another antonym of the word
                  - OR Display another synonym of the word
 
-	- 3. quit
+	3. quit
 			Display the word, its full dict, and quit
 
 > feel free to create a pull request.
