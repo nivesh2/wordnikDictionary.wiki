@@ -8,7 +8,7 @@ This is command line dictionary built using [wordnik](https://www.wordnik.com/) 
 **1. Word Definitions**
 
 - Display definitions of a word. 
-- ./dict def <word>
+- `./dict def word`
 
 **2. Word Synonyms**
 
