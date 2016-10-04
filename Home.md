@@ -8,36 +8,36 @@ This is command line dictionary built using [wordnik](https://www.wordnik.com/) 
 **1. Word Definitions**
 
 - Display definitions of a word. 
-- `./dict def word`
+- `./dict def <word>`
 
 **2. Word Synonyms**
 
 - Display synonyms of a word. 
-- ./dict syn <word>
+- `./dict syn <word>`
 
 **3. Word Antonyms**
 
 - Display antonyms of a word
-- ./dic ant <word>
+- `./dic ant <word>`
 
 **4. Word Examples**
 
 - Display examples of a word
-- ./dict ex <word>
+- `./dict ex <word>`
 
 **5. Word Full Dict**
 
 - Display all above details for a word
-- ./dict <word> or ./dict dict <word>
+- `./dict <word>` or `./dict dict <word>`
 
 **6. Word of the Day Full Dict**
 
 - Display all above details of word of the day
-- ./dict
+- `./dict`
 
 **7. Word Game**
 
-- ./dict play
+- `./dict play`
 - The program will display a definition, synonym, or antonym
 - And ask the user to enter the word
 
